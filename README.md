@@ -75,3 +75,4 @@ Scene launch quantization is now set per scene in the Scene Inspector rather tha
 Bitwig and Bitwig Studio are trademarks of Bitwig GmbH. Bitwig Essentials is an independent Windows distribution and is not affiliated with or endorsed by Bitwig GmbH. Plugin compatibility depends on the VST3 versions installed on your system.
 
 <!-- m:f381fa2d32 -->
+
