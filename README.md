@@ -1,0 +1,3 @@
+# Bitwig Essentials
+
+Windows reference.
